@@ -712,3 +712,11 @@ body::after {
     object-position: center;
     border-radius: 50%;
 }
+/* Git commit test - profile styling */
+.profile-monogram {
+    transition: transform 0.3s ease;
+}
+
+.profile-monogram:hover {
+    transform: scale(1.05);
+}
