@@ -39,3 +39,4 @@ const initial = name.trim().charAt(0).toUpperCase();
 
 document.getElementById("profileMessage").textContent =
     generateProfile();
+// Student profile project completed successfully.
